@@ -85,9 +85,6 @@ Databases
 - Build a persistent key-value store - file I/O, serialization, indexing, WAL
 - Mini-LSM (Rust) - https://skyzh.github.io/mini-lsm/
 - CMU 15-445 (BusTub) - https://15445.courses.cs.cmu.edu/fall2026/
-- PingCAP Talent Plan - https://github.com/pingcap/talent-plan
-  - TinySQL - SQL parsing, query planning, execution
-  - TinyKV - distributed storage, replication, transactions
 - MIT 6.5840 - https://pdos.csail.mit.edu/6.5840/
   - MapReduce
   - Raft consensus
