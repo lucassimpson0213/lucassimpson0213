@@ -101,6 +101,7 @@ Databases
 - Plugin in neovim - https://programmingheadache.com/2026/03/01/my-neovim-deep-dive-40-videos-from-basics-to-advanced/
 - Source Code tooling in typescript - https://www.thenodebook.com/browse
 - Homelab Dashboard - https://go.dev/doc/effective_go?utm_source=chatgpt.com#interfaces_and_types
+- Chess Project in Typescript
 
 
 
