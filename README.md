@@ -8,14 +8,13 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 ### homelab
 - K3's cluster - https://external-teksystems.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/learn/lecture/14224074?start=0#overview
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
-- https://go.dev/doc/effective_go?utm_source=chatgpt.com#interfaces_and_types
 ### Mathematics
 - The plan is to just do tons of reps with algebra maker or ixl https://pro.ixl.com/math/adv-algebra
 - algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/ and trig course krista king - do practice exams
 - Calculus 
 - Discrete Mathematics — Miran Fatta
 - Mastering Data Structures & Algorithms using C and C++ — Abdul Bari⁠￼: Covers implementing and analyzing data structures; the C/C++ focus fits your systems interests.
-- problem generator https://algebramaker.com/exercises/calculus/p-series
+- problem generator https://algebramaker.com/exercises/calculus/p-series or ixl https://pro.ixl.com/math/adv-algebra
 ### Networking
 - version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
 -  Jeremy's IT Lab Udemy Course/ boson netsim onl8y 59 dollars for 3 months - subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
@@ -108,7 +107,7 @@ Databases
 ### Practical Projects
 - Plugin in neovim - https://programmingheadache.com/2026/03/01/my-neovim-deep-dive-40-videos-from-basics-to-advanced/
 - Source Code tooling in typescript - https://www.thenodebook.com/browse
-- Homelab Dashboard
+- Homelab Dashboard - https://go.dev/doc/effective_go?utm_source=chatgpt.com#interfaces_and_types
 
 
 
