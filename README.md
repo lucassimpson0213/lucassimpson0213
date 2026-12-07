@@ -9,7 +9,6 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - K3's cluster - https://external-teksystems.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/learn/lecture/14224074?start=0#overview
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
 ### Mathematics
-- The plan is to just do tons of reps with algebra maker or ixl https://pro.ixl.com/math/adv-algebra
 - algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/ and trig course krista king - do practice exams
 - Calculus 
 - Discrete Mathematics — Miran Fatta
@@ -32,12 +31,6 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - Linux Foundation Certified Systems administator - https://external-teksystems.udemy.com/course/linux-foundation-certified-systems-administrator-lfcs/
 - https://www.reddit.com/r/programming/s/WTuNoX6LtW
 - software design 
-######  Homelab specific items
-- certified Kubernetes admin - https://external-teksystems.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/learn/lecture/14224074#overview
-- Kubernetes (k3s is fine)
-- Prometheus
-- Grafana
-- Ansible
 #### homelab items
 Fleet → Inventory & discovery
 Ansible → Configuration management
