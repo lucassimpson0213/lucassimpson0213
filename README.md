@@ -13,7 +13,6 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/ and trig course krista king - do practice exams
 - Calculus 
 - Discrete Mathematics — Miran Fatta
-- Mastering Data Structures & Algorithms using C and C++ — Abdul Bari⁠￼: Covers implementing and analyzing data structures; the C/C++ focus fits your systems interests.
 - problem generator https://algebramaker.com/exercises/calculus/p-series or ixl https://pro.ixl.com/math/adv-algebra
 ### Networking
 - version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
@@ -87,6 +86,8 @@ Databases
 ### Computer Science
 - Programming in haskell book
 - Continuing interpreter for lox in rust
+- Mastering Data Structures & Algorithms using C and C++ — Abdul Bari⁠
+
 
 ### Practical Projects
 - Plugin in neovim - https://programmingheadache.com/2026/03/01/my-neovim-deep-dive-40-videos-from-basics-to-advanced/
