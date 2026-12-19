@@ -81,17 +81,7 @@ Databases
 - Mini-LSM (Rust) - https://skyzh.github.io/mini-lsm/
 - CMU 15-445 (BusTub) - https://15445.courses.cs.cmu.edu/fall2026/
 - MIT 6.5840 - https://pdos.csail.mit.edu/6.5840/
-  - MapReduce
-  - Raft consensus
-  - Fault-tolerant key-value store
-  - Sharded key-value store
 - PostgreSQL Homelab Project
-  - Deploy PostgreSQL
-  - Automate backups and point-in-time recovery
-  - Configure replication
-  - Monitor with Prometheus and Grafana
-  - Automate restore verification with GitHub Actions
-  - Simulate failures and test recovery
 - Capstone - Build a distributed key-value database with persistence, replication, and automated recovery tests
 
 ### Computer Science
