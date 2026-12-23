@@ -17,7 +17,7 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 ### Networking
 - version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
 -  Jeremy's IT Lab Udemy Course/ boson netsim onl8y 59 dollars for 3 months - subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
--  HTTP Server - scope with codecrafters 0 http://rust-book.cs.brown.edu/ch04-02-references-and-borrowing.html
+-  HTTP Server - scope with codecrafters http://rust-book.cs.brown.edu/ch04-02-references-and-borrowing.html
 -  CS144
 ---
 <details>
