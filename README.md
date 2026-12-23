@@ -16,7 +16,8 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - problem generator https://algebramaker.com/exercises/calculus/p-series or ixl https://pro.ixl.com/math/adv-algebra
 ### Networking
 - version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
--  Jeremy's IT Lab Udemy Course/ boson netsim onl8y 59 dollars for 3 months - subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
+-  Jeremy's IT Lab Udemy Course/Boson netsim only 59 dollars for 3 months 
+-  subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
 -  HTTP Server - scope with codecrafters http://rust-book.cs.brown.edu/ch04-02-references-and-borrowing.html
 -  CS144
 ---
@@ -31,25 +32,7 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - Linux Foundation Certified Systems administator - https://external-teksystems.udemy.com/course/linux-foundation-certified-systems-administrator-lfcs/
 - https://www.reddit.com/r/programming/s/WTuNoX6LtW
 - software design 
-#### homelab items
-Fleet → Inventory & discovery
-Ansible → Configuration management
-Kubernetes → Workload scheduling
-Grafana → Observability
-Backups → Recovery
-librenms -> network observation 
-sempaphore ui - ansible management 
-homepage - ui for all servicez - https://gethomepage.dev/configs/kubernetes/
 
-### more homelab items
-
-Git → Ansible/Semaphore → machines
-Kubernetes → keeps workloads running
-Grafana/LibreNMS → tells you when something is wrong
-Duplicati → runs backups automatically
-Homepage → gives you one place to reach everything
-
-Then automate OS updates, SMART checks, backup schedules, certificate renewal, container restarts, monitoring/alerts, and routine configuration enforcement. At that point, silence means healthy.
  </details>
 
 ---
