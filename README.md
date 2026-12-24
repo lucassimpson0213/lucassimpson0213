@@ -10,12 +10,13 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
 ### Mathematics
-- algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/ and trig course krista king - do practice exams
+- algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/
+- Krista King Trig Course
 - Calculus 
 - Discrete Mathematics — Miran Fatta
 - problem generator https://algebramaker.com/exercises/calculus/p-series or ixl https://pro.ixl.com/math/adv-algebra
 ### Networking
-- version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
+-  version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
 -  Jeremy's IT Lab Udemy Course/Boson netsim only 59 dollars for 3 months 
 -  subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
 -  HTTP Server - scope with codecrafters http://rust-book.cs.brown.edu/ch04-02-references-and-borrowing.html
