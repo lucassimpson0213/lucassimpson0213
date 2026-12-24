@@ -60,12 +60,9 @@ Databases
 ### Distributed Systems / Databases
 - SQL and PostgreSQL fundamentals - https://www.udemy.com/course/sql-and-postgresql
 - CodeCrafters SQLite - https://codecrafters.io/challenges/sqlite
-- Build a persistent key-value store - file I/O, serialization, indexing, WAL
 - Mini-LSM (Rust) - https://skyzh.github.io/mini-lsm/
 - CMU 15-445 (BusTub) - https://15445.courses.cs.cmu.edu/fall2026/
 - MIT 6.5840 - https://pdos.csail.mit.edu/6.5840/
-- PostgreSQL Homelab Project
-- Capstone - Build a distributed key-value database with persistence, replication, and automated recovery tests
 
 ### Computer Science
 - Programming in haskell book
