@@ -4,7 +4,9 @@
 AWS • Kubernetes • Rust • Go • Linux
 
 ## My  Current Roadmap
-https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
+- Note for project tracking
+- Rather than tracking individual tasks in azure devops
+- make development feature driven, define what you want rather than a bunch of possibilities
 ### Homelab - http://100.71.39.12:3000/
 - K3's cluster - https://external-teksystems.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/learn/lecture/14224074?start=0#overview
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
