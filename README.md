@@ -38,7 +38,7 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 ---
 ### Systems
 -  Homelab - http://100.65.51.13:3000/
--  lfcs course
+-  Linux Foundation Certified Systems Administrator - LFCS
 -  Linux Userland TLPI - capstone is build your own docker - https://blog.lizzie.io/linux-containers-in-500-loc.html
 -  If you need help with c - https://beej.us/guide/bgc/pdf/bgc_usl_c_1.pdf
 -  OSTEP - pretty cool linux internals https://kernel-internals.org/categories/storage-io/ - https://github.com/remzi-arpacidusseau/ostep-projects?utm_source=chatgpt.com and https://pages.cs.wisc.edu/~shivaram/cs537-fa24/
