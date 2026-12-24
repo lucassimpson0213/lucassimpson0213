@@ -37,8 +37,8 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 
 ---
 ### Systems
--  maybe https://sadservers.com/scenarios
--  Homelab - http://100.65.51.13:3000/ 
+-  Homelab - http://100.65.51.13:3000/
+-  lfcs course
 -  Linux Userland TLPI - capstone is build your own docker - https://blog.lizzie.io/linux-containers-in-500-loc.html
 -  If you need help with c - https://beej.us/guide/bgc/pdf/bgc_usl_c_1.pdf
 -  OSTEP - pretty cool linux internals https://kernel-internals.org/categories/storage-io/ - https://github.com/remzi-arpacidusseau/ostep-projects?utm_source=chatgpt.com and https://pages.cs.wisc.edu/~shivaram/cs537-fa24/
@@ -52,6 +52,7 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
    
    ##### Links 
    - https://pdos.csail.mit.edu/6.1810/2025/xv6.html
+   - -  maybe https://sadservers.com/scenarios
 </details>
 
 ---
