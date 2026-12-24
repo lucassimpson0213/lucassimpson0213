@@ -17,6 +17,7 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 - problem generator https://algebramaker.com/exercises/calculus/p-series or ixl https://pro.ixl.com/math/adv-algebra
 ### Networking
 -  version control your cisco.cfg files and use vscode extension https://github.com/Aswertus/cisco-lsp
+-  Use Jinja for generating cisco ios scripts
 -  Jeremy's IT Lab Udemy Course/Boson netsim only 59 dollars for 3 months 
 -  subnetting practice https://subnetting.net/Subnetting.aspx?mode=practice
 -  HTTP Server - scope with codecrafters http://rust-book.cs.brown.edu/ch04-02-references-and-borrowing.html
