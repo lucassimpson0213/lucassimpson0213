@@ -5,7 +5,7 @@ AWS • Kubernetes • Rust • Go • Linux
 
 ## My  Current Roadmap
 https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
-### homelab
+### Homelab - http://100.71.39.12:3000/
 - K3's cluster - https://external-teksystems.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/learn/lecture/14224074?start=0#overview
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
@@ -38,7 +38,6 @@ https://youtu.be/ZuIQurh_kDk?is=GPjMbUQxp_pYX90G
 
 ---
 ### Systems
--  Homelab - http://100.65.51.13:3000/
 -  Linux Foundation Certified Systems Administrator - LFCS
 -  Linux Userland TLPI - capstone is build your own docker - https://blog.lizzie.io/linux-containers-in-500-loc.html
 -  If you need help with c - https://beej.us/guide/bgc/pdf/bgc_usl_c_1.pdf
