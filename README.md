@@ -12,6 +12,7 @@ AWS • Kubernetes • Rust • Go • Linux
 - https://www.cncf.io/phippy/the-childrens-illustrated-guide-to-kubernetes/
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
 ### Mathematics
+- financial accounting 
 - algebra course -  https://external-teksystems.udemy.com/course/integralcalc-algebra/
 - Krista King Trig Course
 - Calculus 
